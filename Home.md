@@ -13,13 +13,13 @@ It can be simply installed using npm.
 
 `npm install -g @angular/cli`
 
--now go to [https://github.com/sabadia/eduShare](https://github.com/sabadia/eduShare) 
--click clone or download 
--download zip
--after download unzip the folder 
--open cmd on the project folder
--use those command
-`npm install`
-`ng server`
--then go to [http://localhost:4200](http://localhost:4200)
--done
+-now go to [https://github.com/sabadia/eduShare](https://github.com/sabadia/eduShare) <br>
+-click clone or download <br>
+-download zip <br>
+-after download unzip the folder <br>
+-open cmd on the project folder <br>
+-use those command <br>
+`npm install` <br>
+`ng server` <br>
+-then go to [http://localhost:4200](http://localhost:4200) <br>
+-done <br>
