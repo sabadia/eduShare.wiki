@@ -13,6 +13,8 @@ It can be simply installed using npm.
 
 `npm install -g @angular/cli`
 
+### 3.install git from here [https://git-scm.com/download/win](https://git-scm.com/download/win)
+
 -now go to [https://github.com/sabadia/eduShare](https://github.com/sabadia/eduShare) <br>
 -click clone or download <br>
 -download zip <br>
