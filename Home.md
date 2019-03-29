@@ -20,6 +20,6 @@ It can be simply installed using npm.
 -open cmd on the project folder <br>
 -use those command <br>
 `npm install` <br>
-`ng server` <br>
+`ng serve` <br>
 -then go to [http://localhost:4200](http://localhost:4200) <br>
 -done <br>
